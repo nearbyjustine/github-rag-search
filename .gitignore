@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Application Data
+repo/
+chroma_db/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Mac OS
+.DS_Store
